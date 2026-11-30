@@ -17,7 +17,7 @@
     "@graphql-codegen/typescript-graphql-request": "^8.0.2",
     "@graphql-codegen/typescript-operations": "^7.0.1",
     "astro": "^7.4.13",
-    "caniuse-lite": "^1.0.30001826",
+    "caniuse-lite": "^1.0.30001828",
     "graphql": "^17.1.0",
     "graphql-request": "^7.4.0",
     "gray-matter": "^4.0.3",
