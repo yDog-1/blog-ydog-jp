@@ -15,7 +15,7 @@
     "@fontsource/zen-kaku-gothic-new": "^5.3.1",
     "@graphql-codegen/typescript": "^7.0.1",
     "@graphql-codegen/typescript-graphql-request": "^8.0.2",
-    "@graphql-codegen/typescript-operations": "^7.0.1",
+    "@graphql-codegen/typescript-operations": "^7.0.3",
     "astro": "^7.4.13",
     "caniuse-lite": "^1.0.30001826",
     "graphql": "^17.1.0",
