@@ -11,24 +11,24 @@
     "fmtlint": "bunx biome check --write ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/zen-kaku-gothic-new": "^5.3.1",
     "@graphql-codegen/typescript": "^7.0.1",
     "@graphql-codegen/typescript-graphql-request": "^8.0.2",
     "@graphql-codegen/typescript-operations": "^7.0.3",
-    "astro": "^7.4.13",
-    "caniuse-lite": "^1.0.30001828",
+    "astro": "^7.4.14",
+    "caniuse-lite": "^1.0.30001829",
     "graphql": "^17.1.0",
     "graphql-request": "^7.4.0",
     "gray-matter": "^4.0.3",
-    "marked": "^18.3.0"
+    "marked": "^18.4.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@graphql-codegen/cli": "^8.0.0",
     "@graphql-codegen/client-preset": "^7.0.1",
     "@octokit/auth-app": "^8.3.1",
-    "@octokit/request": "^10.0.16",
+    "@octokit/request": "^10.0.19",
     "@tailwindcss/vite": "^4.3.5",
     "shiki": "^4.6.0",
     "tailwindcss": "^4.3.5",
