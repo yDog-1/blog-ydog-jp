@@ -21,7 +21,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2.2.0
         with:
           bun-version: 1.4.4
-      - uses: actions/create-github-app-token@v3.4.0
+      - uses: actions/create-github-app-token@v3.5.0
         id: articles-token
         with:
           client-id: ${{ vars.ARTICLES_CLIENT_ID }}
